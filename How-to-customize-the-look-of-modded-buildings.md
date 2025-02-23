@@ -1,10 +1,10 @@
 ## 1. Somewhere in your mod, create a blueprint inheriting `Object` and name it `CartographOverrideData`.
 ![image](https://github.com/user-attachments/assets/d0752b7f-86d1-41e6-86d4-b5f5356b5f27)
+
 ![image](https://github.com/user-attachments/assets/7cca4077-4257-455f-8537-feb90bcd80f0)
 
-
-## 2. Now you need to choose the variables you want to override. As of 0.9.0, overrideable variables are:
-
+## 2. Now you need to choose the variables you want to override.
+As of 0.9.0, overrideable variables are:
 ### Variable List
 ```c++
 // Custom texture override for each Buildable.
@@ -114,6 +114,7 @@ struct FBuildLayerData
 Create a Blueprint Structure and add fields accordingly. The name of the structure doesn't matter, as long as the name and type of the fields are matching.
 
 ![image](https://github.com/user-attachments/assets/99488bb1-6455-4608-a34b-6cf60dfe1226)
+
 ![image](https://github.com/user-attachments/assets/cc8250f9-a51d-4e81-b82a-7bd5ece1b753)
 
 ## 4. Compile the blueprint, and edit the default value of the variables.
