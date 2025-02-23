@@ -185,7 +185,7 @@ It'll print every detail of the layer category data you've added.
 3. If its subcategory is found in `BuildCategoryDataMap`, use that data.
 4. If its main category is found in `BuildCategoryDataMap`, use that data.
 
-`MaterialBuildCategoryDataOverrideMap` works as if all the buildings of the Material are registered in `BuildableBuildCategoryDataOverrideMap`. Other `Material***Override` works like this as well.
+`MaterialBuildCategoryDataOverrideMap` works as if all the buildings of the Material are registered in `BuildableBuildCategoryDataOverrideMap`. Other `Material***Override`s work like this as well.
 
 Splines, wires, and beams are treated separately.
 
