@@ -1,5 +1,7 @@
 ## 1. Somewhere in your mod, create a blueprint inheriting `Object` and name it `CartographOverrideData`.
 ![image](https://github.com/user-attachments/assets/d0752b7f-86d1-41e6-86d4-b5f5356b5f27)
+![image](https://github.com/user-attachments/assets/7cca4077-4257-455f-8537-feb90bcd80f0)
+
 
 ## 2. Now you need to choose the variables you want to override. As of 0.9.0, overrideable variables are:
 
