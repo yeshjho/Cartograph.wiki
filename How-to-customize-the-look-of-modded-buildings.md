@@ -123,7 +123,7 @@ Create a Blueprint Structure and add fields accordingly. The name of the structu
 ## Debugging
 It leaves logs while discovering the override data.
 
-If the name and type of the property is matching, it'll say `Found (struct) property: [property name]`.
+If the name and type of the property are matching, it'll say `Found (struct) property: [property name]`.
 
 If the name is matching but the type is mismatching, it'll say so.
 
@@ -177,7 +177,7 @@ It'll print every detail of the layer category data you've added.
 ```
 
 ## Notes
-- You can also override the vanilla buildings data and Cartograph's default data, but be mindful that if 2 or more mods tries to override for the same key, the order is not guaranteed.
+- You can also override the vanilla buildings data and Cartograph's default data, but be mindful that if 2 or more mods try to override the same key, the order is not guaranteed.
 
 - The logic to decide how to draw a building is:
 1. If it has its own texture (`BuildableIconOverrideMap`), use that texture.
@@ -189,4 +189,4 @@ It'll print every detail of the layer category data you've added.
 
 Splines, wires, and beams are treated separately.
 
-- For the rectangle size of a building, it first checks if it has a clearance box (`M Clearance Data`) if found, uses that. If not, it'll try to calculate from the bounds of the components. If you don't like the calculated size, use the size override.
+- For the rectangle size of a building, it first checks if it has a clearance box (`M Clearance Data`) and uses that if found. If not, it'll try to calculate from the bounds of the components. If you don't like the calculated size, use the size override.
