@@ -63,9 +63,9 @@ struct FSplineData
 {
     FLinearColor Color;
     float Thickness;
+    /** As you can't add new configs, it should be one of ConveyorBeltSplineSegments, PipelineSplineSegments, RailwaySegments, or HypertubeSegments **/
     FName SegmentsConfigName;
     bool UseTangents;
-    int SegmentsCached;
 };
 
 
